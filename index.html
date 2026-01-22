@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Factorial</title>
+    </head>
+    <body>
+        <h3>Calculate Factorial</h3>
+        <button onclick="displayDate()">Display Date</button>
+        <input type="text" id="tab">
+        <button onclick="CalculateFactorial()">Calculate Factorial</button>
+        <p id="Output"></p>
+
+        <script>
+            function displayDate() {
+                let d = new Date();
+                let day = d.getDate();
+                let month = d.getMonth() + 1;
+                let year = d.getFullYear();
+                document.getElementById("tab").value = day + "-" + month + "-" + year;
+            }
+            function CalculateFactorial() {
+                let ans = 1;
+                const num = prompt("Enter a number");
+                if (num == "") {
+                    document.getElementById("Output").innerText;
+                }
+                for (let i=1; i<=num; i++) {
+                    ans = ans * i;
+                    
+                }
+                alert (ans);
+            }
+        </script>
+    </body>
+</html>
